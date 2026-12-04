@@ -10,46 +10,29 @@ function EllasCafe() {
         <div className="col-12 col-lg-9">
           <div className="ellas-clearfix-custom">
             <div className="ellas-logo-container rounded">
-              <a
-                href="https://ellasbakery.uk/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="ellas-inline-link"
-              >
-                <img
-                  src={ellasCafeLogo}
-                  alt="Ella's Café Logo"
-                  className="ellas-portfolio-logo img-fluid"
-                />
-              </a>
+              <img
+                src={ellasCafeLogo}
+                alt="Ella's Cafe Logo"
+                className="ellas-portfolio-logo img-fluid"
+              />
             </div>
 
             <h2 className="h5 mt-4">1. Business Purpose</h2>
             <p>
-              The client is{" "}
-              <a
-                href="https://ellasbakery.uk/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="ellas-inline-link"
-              >
-                Ella&apos;s Café
-                <span className="ellas-external-icon">&#x2197;</span>
-              </a>
-              , a newly established independent café in Winchmore Hill, London,
-              looking to establish a strong local presence and attract customers
-              through a professional website. I developed a bespoke web
-              application to complement the café&apos;s physical presence by
-              providing an online platform where visitors can discover the
-              business, explore its food and beverage menus, read customer
-              reviews, and find essential information such as its location and
-              opening hours.
+              The client is Ella&apos;s Cafe, a newly established independent
+              cafe in Winchmore Hill, London, looking to establish a strong
+              local presence and attract customers through a professional
+              website. I developed a bespoke web application to complement the
+              cafe&apos;s physical presence by providing an online platform
+              where visitors can discover the business, explore its food and
+              beverage menus, read customer reviews, and find essential
+              information such as its location and opening hours.
             </p>
             <p>
               A key objective was to create a visual identity that preserves the
               authenticity and charm of Greek culture while introducing a more
               modern and luxurious aesthetic. The design was intended to reflect
-              the character of the café and create a cohesive experience between
+              the character of the cafe and create a cohesive experience between
               its physical environment and online presence.
             </p>
             <p>
@@ -111,7 +94,7 @@ function EllasCafe() {
             <ul>
               <li>
                 <strong>Responsive brand showcase and hero section</strong> -
-                presenting the café&apos;s identity through a modern, visually
+                presenting the cafe&apos;s identity through a modern, visually
                 engaging design
               </li>
               <li>
@@ -129,7 +112,7 @@ function EllasCafe() {
               </li>
               <li>
                 <strong>About Us section</strong> - communicating the
-                café&apos;s story, coffee origins and connection to Greek
+                cafe&apos;s story, coffee origins and connection to Greek
                 culture
               </li>
               <li>
@@ -138,7 +121,7 @@ function EllasCafe() {
               </li>
               <li>
                 <strong>Interactive location guide</strong> - providing visitors
-                with access to the café&apos;s location and directions
+                with access to the cafe&apos;s location and directions
               </li>
               <li>
                 <strong>Opening hours</strong> - displaying business hours and
@@ -160,14 +143,14 @@ function EllasCafe() {
 
             <h2 className="h5 mt-4">5. Outcome</h2>
             <p>
-              The application provides the café with a professional online
+              The application provides the cafe with a professional online
               presence that supports local brand awareness and makes it easier
               for potential customers to discover the business.
             </p>
             <p>
               By combining an interactive menu catalogue, live Google reviews
               and accessible location information, the website gives visitors
-              the information they need when deciding whether to visit the café.
+              the information they need when deciding whether to visit the cafe.
             </p>
             <p>
               The administrative dashboard also gives the client greater
@@ -180,7 +163,7 @@ function EllasCafe() {
               opportunity to implement dynamic menu filtering based on multiple
               criteria, integrate an external API for live customer feedback,
               and build a content management interface tailored to the
-              operational needs of an independent café.
+              operational needs of an independent cafe.
             </p>
 
             <p className="ellas-github-inspection-block">
